@@ -19,295 +19,102 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Dario Rodighiero — Pianist Dublin","url":"https://dariorodighiero.github.io/","image":"https://dariorodighiero.github.io/imgs/profile.jpeg","description":"Dublin-based pianist for weddings, hotels, corporate and private events. Resident pianist at the College Green Hotel.","email":"dario.rodighiero@gmail.com","telephone":"+353852142295","areaServed":{"@type":"City","name":"Dublin"},"address":{"@type":"PostalAddress","addressLocality":"Dublin","addressCountry":"IE"},"sameAs":["https://www.instagram.com/duckrostico/"],"founder":{"@type":"Person","name":"Dario Rodighiero","jobTitle":"Pianist"}}
 </script>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-body {
-  margin: 0;
-  font-family: 'Inter', sans-serif;
-  color: #2c2c2c;
-  background: #faf8f6;
-}
-
-/* HERO */
-.hero {
-  display: flex;
-  min-height: 90vh;
-}
-
-.hero-text {
-  width: 50%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 60px;
-  background: #1f1f1f;
-  color: white;
-  position: relative;
-  overflow: hidden;
-}
-
-/* Subtle background reflection */
-.hero-text::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: url('./imgs/profile.jpeg');
-  background-size: cover;
-  background-position: center;
-  opacity: 0.05;
-  transform: scaleX(-1);
-  z-index: 0;
-}
-
-/* Keep text above overlay */
-.hero-text * {
-  position: relative;
-  z-index: 1;
-}
-
-.hero-text h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: 3em;
-  margin-bottom: 10px;
-}
-
-.hero-image {
-  width: 50%;
-  background-image: url('./imgs/profile.jpeg');
-  background-size: contain;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-color: #faf8f6;
-}
-
-/* SECTIONS */
-section {
-  max-width: 900px;
-  margin: auto;
-  padding: 60px 20px;
-}
-
-h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 2em;
-  margin-bottom: 15px;
-}
-
-.alt {
-  background: #f1ebe5;
-}
-
-/* CTA */
-.cta {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 12px 24px;
-  background: #c08a5d;
-  color: white;
-  text-decoration: none;
-  font-weight: 500;
-}
-
-/* VIDEO */
-iframe {
-  width: 100%;
-  height: 315px;
-  margin-top: 20px;
-  border: none;
-}
-
-/* PRICING */
-.pricing p {
-  margin-bottom: 20px;
-}
-
-/* FOOTER */
-footer {
-  background: #1f1f1f;
-  color: white;
-  text-align: center;
-  padding: 30px;
-}
-
-/* MOBILE */
-@media (max-width: 768px) {
-  .hero {
-    flex-direction: column;
-  }
-
-  .hero-text, .hero-image {
-    width: 100%;
-  }
-
-  .hero-text {
-    padding: 40px 20px;
-  }
-
-  .hero-image {
-    height: 400px;
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
-}
+:root{--ink:#211d1a;--cream:#faf7f2;--gold:#b07d4f;--gold2:#c99a67;--muted:#6f655c;--line:#e7ddd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+a{color:inherit}nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 28px;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-family:"Playfair Display",serif;font-size:1.25rem;font-weight:700;text-decoration:none}.logo span{color:var(--gold)}
+.links{display:flex;gap:22px;font-size:.92rem}.links a{text-decoration:none;color:var(--muted)}.links a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:88vh;background:#1d1a17;color:#fff}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding:72px 64px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;color:var(--gold2);margin:0 0 18px}
+h1{font-family:"Playfair Display",serif;font-size:clamp(2.6rem,5.2vw,4.4rem);line-height:1.05;margin:0 0 20px;font-weight:600}
+.lede{font-size:1.15rem;color:#e8ded2;max-width:34rem;margin:0 0 30px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:var(--gold2)}.btn-ghost{border:1px solid #8a7a68;color:#fff}
+.hero-note{margin-top:26px;color:#cbbfab;font-size:.95rem}.hero-img{background:url('./imgs/profile.jpeg') center/cover no-repeat;min-height:420px}
+section{max-width:1080px;margin:auto;padding:76px 24px}h2{font-family:"Playfair Display",serif;font-size:clamp(1.9rem,3.4vw,2.6rem);margin:0 0 14px;line-height:1.15}
+.sub{color:var(--muted);max-width:44rem;margin:0 0 36px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}.card h3{font-family:"Playfair Display",serif;font-size:1.35rem;margin:0 0 10px}.card p{color:var(--muted);margin:0}
+.alt{background:#f1ebe3;max-width:none}.alt-inner{max-width:1080px;margin:auto}
+ul.tick{list-style:none;padding:0;margin:18px 0}ul.tick li{padding-left:28px;position:relative;margin:10px 0}ul.tick li:before{content:"♪";position:absolute;left:0;color:var(--gold)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.video{aspect-ratio:16/9;width:100%;border:0;border-radius:18px;background:#000}
+.price{font-family:"Playfair Display",serif;font-size:1.6rem;color:var(--gold);margin:8px 0}
+form{display:grid;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+label{font-size:.9rem;font-weight:600}input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+button{border:0;cursor:pointer;font:inherit}footer{background:#1d1a17;color:#cbbfab;padding:44px 24px;text-align:center}
+footer a{color:#fff}@media(max-width:820px){.hero,.split{grid-template-columns:1fr}.hero-text{padding:52px 26px}.links{display:none}section{padding:54px 20px}}
 </style>
 </head>
-
 <body>
+<nav><a class="logo" href="#top">Dario <span>Rodighiero</span></a>
+<div class="links"><a href="#weddings">Weddings</a><a href="#hotels">Hotels</a><a href="#events">Events</a><a href="#watch">Watch</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div></nav>
 
-<!-- HERO -->
-<div class="hero">
-  <div class="hero-text">
-    <h1>Dario Rodighiero</h1>
-    <p>Creative Pianist • Improviser • Dublin</p>
-    <p>Piano music that adapts, listens, and comes alive in the moment.</p>
-    <a class="cta" href="#contact">Check Availability</a>
-  </div>
-  <div class="hero-image"></div>
-</div>
+<header class="hero" id="top">
+<div class="hero-text">
+<p class="eyebrow">Creative Pianist • Improviser • Dublin</p>
+<h1>Piano music that adapts, listens, and comes alive in the moment.</h1>
+<p class="lede">Elegant live piano for weddings, hotels, corporate and private events — tailored in real time to the mood of your day, never intrusive, always connected.</p>
+<div class="cta-row"><a class="btn btn-gold" href="#contact">Check availability</a><a class="btn btn-ghost" href="#watch">Watch &amp; listen</a></div>
+<p class="hero-note">Resident pianist at the College Green Hotel, Dublin.</p>
+</div><div class="hero-img" role="img" aria-label="Dario Rodighiero at the piano"></div>
+</header>
 
-<!-- ATMOSPHERE -->
-<section class="alt">
-  <h2>Creating the right atmosphere</h2>
-  <p>
-    Music plays a key role in how a space feels.
-    My approach is to listen and adapt in real time, creating a natural and elegant atmosphere
-    that supports the moment — never intrusive, always connected.
-  </p>
-</section>
-
-<!-- EVENTS -->
 <section>
-  <h2>Live Piano for Events</h2>
+<h2>Creating the right atmosphere</h2>
+<p class="sub">Music plays a key role in how a space feels. My approach is to listen and adapt in real time, creating a natural and elegant atmosphere that supports the moment.</p>
+<div class="cards">
+<article class="card" id="weddings"><h3>Wedding Piano</h3><p>Ceremony, drinks reception and dinner music, adapted live — classical, modern, film music or improvised pieces that feel personal, never generic.</p></article>
+<article class="card" id="hotels"><h3>Hotels &amp; Residencies</h3><p>Refined background piano for luxury venues, regular performer at the College Green Hotel, one of Dublin’s leading hotels.</p></article>
+<article class="card" id="events"><h3>Corporate &amp; Private</h3><p>Wedding receptions, corporate functions and intimate private dinners — repertoire chosen and improvised to match your guests and your room.</p></article>
+</div></section>
 
-  <p>
-    Elegant, atmospheric piano for weddings, corporate events, and private functions in Dublin.
-    Regular performer at The College Green Hotel Dublin, one of the city’s leading luxury venues.
-  </p>
+<div class="alt"><section class="alt-inner"><div class="split">
+<div><h2>Wedding piano, moment by moment</h2>
+<p class="sub">From the first guest arriving to the last glass of the drinks reception, the music follows your day.</p>
+<ul class="tick"><li>Ceremony — processional, signing and exit music</li><li>Drinks reception — elegant, conversational atmosphere</li><li>Dinner — warm background piano that never overwhelms</li><li>Your songs, reimagined as jazz arrangements</li></ul>
+<a class="btn btn-gold" href="#contact">Check your date</a></div>
+<div><h2>Lessons &amp; recording</h2>
+<p class="sub">Learn to play freely, not just correctly — improvisation, listening and finding your own musical voice. Expressive piano recordings for songwriters and artists, with a flexible, collaborative approach to sound and arrangement.</p>
+<ul class="tick"><li>Creative piano lessons in Dublin and online</li><li>Remote piano recording, from €80 per track</li><li>Custom arrangements and collaborations</li></ul></div>
+</div></section></div>
 
-  <p>
-    I specialise in creating a refined musical atmosphere that enhances the space without overwhelming it —
-    whether it’s a wedding reception, a corporate event, or an intimate private dinner.
-  </p>
+<section id="watch"><h2>Watch &amp; listen</h2>
+<p class="sub">A taste of the playing — more on Instagram <a href="https://www.instagram.com/duckrostico/">@duckrostico</a>.</p>
+<iframe class="video" src="https://www.youtube.com/embed/8prZniV9qAs" title="Dario Rodighiero piano performance" loading="lazy" allowfullscreen></iframe></section>
 
-  <ul>
-    <li>Weddings & receptions</li>
-    <li>Corporate events & business functions</li>
-    <li>Private parties & luxury venues</li>
-  </ul>
+<div class="alt"><section class="alt-inner"><h2>About Dario</h2>
+<p class="sub">I am an Italian pianist based in Dublin, specialising in improvisation and expressive performance. My work is centred on creating music that responds to each moment — whether in live settings, teaching, or recording sessions.</p>
+</section></div>
 
-  <p>
-    Each performance is tailored in real time, combining improvisation and carefully chosen repertoire
-    to match the mood of your event.
-  </p>
+<section id="pricing"><h2>Pricing &amp; packages</h2><p class="sub">Guide prices — every event is quoted personally.</p>
+<div class="cards">
+<article class="card"><h3>Live piano for events</h3><p class="price">€250–€600</p><p>Depending on duration, location and type of event. Ideal for weddings, receptions, corporate events and private dinners.</p></article>
+<article class="card"><h3>Piano lessons</h3><p class="price">€40 / €60</p><p>45 minutes / 60 minutes. First lesson available at a reduced rate.</p></article>
+<article class="card"><h3>Recording sessions</h3><p class="price">From €80</p><p>Per track. Custom arrangements and collaborative sessions available.</p></article>
+</div></section>
 
-  <a class="cta" href="#contact">Check availability & pricing</a>
-</section>
-  
-<section class="alt">
-  <h2>Wedding Piano</h2>
+<section id="faq"><h2>Frequently asked questions</h2>
+<h3>How much does it cost to hire a piano player in Dublin?</h3><p>Live piano for events is typically from €250 to €600 depending on duration, location and type of event. Contact Dario for a personalised quote for your date.</p>
+<h3>Do you play weddings outside Dublin?</h3><p>Yes — Dario is based in Dublin and available for weddings and events across Ireland. Travel is quoted with your date and venue.</p>
+<h3>What music can you play?</h3><p>Classical, jazz standards, elegant arrangements of well-known songs, film music and improvised pieces tailored to the mood of your event.</p>
+<h3>What if the venue has no piano?</h3><p>Many venues have a piano; if yours does not, mention it in your enquiry so suitable keyboard options can be discussed.</p></section>
 
-  <p>
-    Live piano music for weddings in Dublin, designed to enhance each moment of your day
-    with elegance and sensitivity.
-  </p>
+<div class="alt"><section class="alt-inner" id="contact"><div class="split">
+<div><h2>Check availability</h2><p class="sub">Tell me about your date, venue and the atmosphere you imagine. I reply personally.</p>
+<p>Email: <a href="mailto:dario.rodighiero@gmail.com">dario.rodighiero@gmail.com</a><br>
+WhatsApp: <a href="https://wa.me/353852142295">+353 85 214 2295</a></p>
+<p class="sub">Available for bookings, lessons and collaborations across Ireland.</p></div>
+<form onsubmit="event.preventDefault();var f=this;var body=encodeURIComponent('Name: '+f.name.value+'\nDate: '+f.date.value+'\nEvent: '+f.type.value+'\nVenue: '+f.venue.value+'\n\n'+f.message.value);location.href='mailto:dario.rodighiero@gmail.com?subject='+encodeURIComponent('Piano enquiry — '+f.type.value+' '+f.date.value)+'&body='+body;">
+<label>Your name<input name="name" required></label>
+<label>Event date<input name="date" type="date"></label>
+<label>Event type<select name="type"><option>Wedding</option><option>Hotel / residency</option><option>Corporate event</option><option>Private party</option><option>Piano lessons</option><option>Recording</option><option>Other</option></select></label>
+<label>Venue / location<input name="venue"></label>
+<label>Message<textarea name="message" rows="4" placeholder="Timings, piano at the venue, songs you love…"></textarea></label>
+<button class="btn btn-gold" type="submit">Send enquiry</button></form>
+</div></section></div>
 
-  <p>
-    From the ceremony to the reception, the music is adapted in real time —
-    creating a natural, emotional atmosphere that feels personal and never generic.
-  </p>
-
-  <ul>
-    <li>Ceremony (processional, signing, exit music)</li>
-    <li>Drinks reception</li>
-    <li>Dinner / background atmosphere</li>
-  </ul>
-
-  <p>
-    Repertoire can include classical, modern, film music, or completely improvised pieces
-    tailored to the mood of your wedding.
-  </p>
-
-  <a class="cta" href="#contact">Check availability for your date</a>
-</section>
-<!-- LESSONS -->
-<section class="alt">
-  <h2>Piano Lessons – A Creative Approach</h2>
-  <p>
-    Learn to play freely, not just correctly. These lessons focus on
-    improvisation, listening, and developing your own musical voice.
-  </p>
-</section>
-
-<!-- RECORDING -->
-<section>
-  <h2>Piano Recording & Collaboration</h2>
-  <p>
-    Expressive piano recordings for songwriters and artists, with a flexible
-    and collaborative approach to sound and arrangement.
-  </p>
-</section>
-
-<!-- VIDEO -->
-<section class="alt">
-  <h2>Watch & Listen</h2>
-  <iframe src="https://www.youtube.com/embed/8prZniV9qAs"></iframe>
-</section>
-
-<!-- ABOUT -->
-<section>
-  <h2>About</h2>
-  <p>
-    I am an Italian pianist based in Dublin, specialising in improvisation and
-    expressive performance. My work is centred on creating music that responds
-    to each moment — whether in live settings, teaching, or recording sessions.
-  </p>
-</section>
-
-<!-- PRICING -->
-<section class="alt pricing">
-  <h2>Pricing & Packages</h2>
-
-  <p><strong>Live Piano for Events</strong><br>
-  From €250 to €600 depending on duration, location, and type of event.<br>
-  Ideal for weddings, receptions, corporate events, and private dinners.</p>
-
-  <p><strong>Piano Lessons</strong><br>
-  €40 (45 minutes) / €60 (60 minutes)<br>
-  First lesson available at a reduced rate.</p>
-
-  <p><strong>Recording Sessions</strong><br>
-  From €80 per track<br>
-  Custom arrangements and collaborative sessions available.</p>
-
-  <p><em>Feel free to get in touch for a personalised quote.</em></p>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Email: dario.rodighiero@gmail.com</p>
-  <p>WhatsApp: +353 852142295</p>
-  <p>Available for bookings, lessons, and collaborations.</p>
-</section>
-
-<footer>
-  <p>© Dario Rodighiero</p>
-</footer>
-
-
-<section id="faq">
-  <h2>Frequently Asked Questions</h2>
-  <h3>How much does it cost to hire a piano player in Dublin?</h3>
-  <p>Live piano for events is typically from €250 to €600 depending on duration, location and type of event. Contact Dario for a personalised quote for your date.</p>
-  <h3>Do you play weddings outside Dublin?</h3>
-  <p>Yes — Dario is based in Dublin and available for weddings and events across Ireland. Travel is quoted with your date and venue.</p>
-  <h3>What music can you play?</h3>
-  <p>Classical, jazz standards, elegant arrangements of well-known songs, film music and improvised pieces tailored to the mood of your event.</p>
-  <h3>What if the venue has no piano?</h3>
-  <p>Many venues have a piano; if yours does not, mention it in your enquiry so suitable keyboard options can be discussed.</p>
-</section>
-</body>
-</html>
+<footer>Dario Rodighiero — pianist in Dublin · <a href="mailto:dario.rodighiero@gmail.com">dario.rodighiero@gmail.com</a> · <a href="https://www.instagram.com/duckrostico/">Instagram</a></footer>
+</body></html>
