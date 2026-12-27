@@ -26,6 +26,21 @@ form{background:#17171a;border:1px solid #2c2c30;border-left:6px solid #e8c33a;p
 input,select,textarea{border:1px solid #3a3a40;border-radius:0;background:#0d0d0f;color:#f2ead9}
 button{padding:15px;border:0;background:#e8c33a;color:#111;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
 footer{padding:36px 24px;color:#9a917e;border-top:3px solid #e8c33a;font-size:.92rem}
+
+/* Aesthetic polish 27 Dec: poster textures from Dario's own video stills, darkened for contrast */
+body{background:linear-gradient(180deg,#0d0d0f,#111114 45%,#0d0d0f)}
+.hero{isolation:isolate}
+.hero::before{opacity:.62}
+.eyebrow{border-left:6px solid #e8c33a;padding-left:12px}
+h2{position:relative;padding-left:18px}
+h2::before{content:'';position:absolute;left:0;top:.12em;bottom:.12em;width:6px;background:#e8c33a}
+section{position:relative;padding:38px 28px;background:linear-gradient(rgba(13,13,15,.94),rgba(13,13,15,.97)),url('https://i.ytimg.com/vi/GK_lJ_vxq3I/hqdefault.jpg') center/cover;border:1px solid #2c2c30}
+section:nth-of-type(even){background:linear-gradient(rgba(13,13,15,.93),rgba(13,13,15,.97)),url('https://i.ytimg.com/vi/un7zl2twgvg/hqdefault.jpg') center/cover}
+.card{transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translate(-2px,-2px);border-color:#e8c33a}
+.vid img{filter:saturate(.85) contrast(1.05)}
+footer{background:linear-gradient(rgba(13,13,15,.9),rgba(13,13,15,.96)),url('https://i.ytimg.com/vi/vnEttUGduEY/hqdefault.jpg') center/cover;color:#f2ead9;padding:36px 24px;text-align:center;border-top:3px solid #e8c33a}
+@media(max-width:640px){section{padding:28px 16px}}
 </style><!-- Background: blurred still from Dario Rodighiero's own YouTube hotel-piano video --></head><body>
 <div class="banner">PREVIEW — not yet live · dublinpianist.ie</div>
 <nav><a class="logo" href="#">Dario Rodighiero</a><a href="#enquire">Check availability</a></nav>

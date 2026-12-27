@@ -25,6 +25,22 @@ form{background:#fff;border:1px solid #f0e2d4;border-radius:4px;padding:32px;dis
 input,select,textarea{border:1px solid #e3cfbf;border-radius:4px;background:#fdf9f4}
 button{padding:14px;border:0;border-radius:999px;background:#a9715c;color:#fff;font-weight:700;letter-spacing:.05em}
 footer{padding:40px 24px;text-align:center;color:#8a7466;border-top:1px solid #ecdccf;font-size:.92rem}
+
+/* Aesthetic polish 27 Dec: decorative backgrounds from Dario's own video stills, blurred/low-opacity */
+body{background:linear-gradient(180deg,#fdf9f4,#fbf1e8 38%,#fdf9f4),radial-gradient(600px 300px at 8% 18%,rgba(217,164,146,.18),transparent 70%),radial-gradient(700px 340px at 92% 62%,rgba(232,195,154,.16),transparent 70%)}
+.hero{isolation:isolate}
+.hero .eyebrow::before,.hero .eyebrow::after{content:'—  ❦  —';display:block;color:#b98a73;letter-spacing:.35em;font-size:.8rem;margin:0 auto 14px}
+.hero .eyebrow::after{margin:14px auto 0}
+h2{position:relative}
+h2::after{content:'❦';display:block;color:#c39a82;font-size:1rem;margin-top:10px;letter-spacing:.5em}
+section{position:relative;padding:34px 28px;border-radius:18px}
+section:nth-of-type(odd){background:linear-gradient(rgba(253,249,244,.93),rgba(253,249,244,.96)),url('https://i.ytimg.com/vi/8prZniV9qAs/hqdefault.jpg') center/cover}
+section:nth-of-type(even){background:linear-gradient(rgba(251,238,230,.94),rgba(253,249,244,.97)),url('https://i.ytimg.com/vi/Q7co6gLY7Xk/hqdefault.jpg') center/cover}
+.card{border-radius:14px;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 24px 48px rgba(169,113,92,.16)}
+.vid{border-radius:14px}
+footer{background:linear-gradient(rgba(67,53,47,.88),rgba(67,53,47,.94)),url('https://i.ytimg.com/vi/bweLN44JUX4/hqdefault.jpg') center/cover;color:#f7eadf;padding:36px 24px;text-align:center}
+@media(max-width:640px){section{padding:26px 16px}}
 </style><!-- Background: blurred still from Dario Rodighiero's own YouTube hotel-piano video --></head><body>
 <div class="banner">PREVIEW — not yet live · weddingpianistdublin.ie</div>
 <nav><a class="logo" href="#">Dario Rodighiero</a><a href="#enquire">Check availability</a></nav>

@@ -27,6 +27,19 @@ form{background:rgba(255,255,255,.04);border:1px solid rgba(200,168,106,.4);padd
 input,select,textarea{border:1px solid rgba(200,168,106,.45);border-radius:2px;background:#0b1713;color:#ece5d8}
 button{padding:14px;border:1px solid #c8a86a;background:#c8a86a;color:#12211c;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 footer{padding:42px 24px;text-align:center;color:#a99a80;border-top:1px solid rgba(200,168,106,.35);font-size:.92rem}
+
+/* Aesthetic polish 27 Dec: lobby washes from Dario's own video stills, blurred/darkened */
+body{background:linear-gradient(180deg,#12211c,#0e1b16 50%,#12211c)}
+.hero{isolation:isolate}
+.eyebrow::before,.eyebrow::after{content:'';display:block;width:72px;height:1px;background:linear-gradient(90deg,transparent,#c8a86a,transparent);margin:0 auto 16px}
+.eyebrow::after{margin:16px auto 0}
+section{position:relative;padding:40px 30px;border:1px solid rgba(200,168,106,.22);background:linear-gradient(rgba(18,33,28,.94),rgba(14,27,22,.97)),url('https://i.ytimg.com/vi/tHVot4liTvI/hqdefault.jpg') center/cover}
+section:nth-of-type(even){background:linear-gradient(rgba(18,33,28,.93),rgba(14,27,22,.97)),url('https://i.ytimg.com/vi/Q7co6gLY7Xk/hqdefault.jpg') center/cover}
+.card{transition:border-color .25s ease,background .25s ease}
+.card:hover{border-color:rgba(200,168,106,.75);background:rgba(255,255,255,.07)}
+.vid img{filter:saturate(.9) brightness(.96)}
+footer{background:linear-gradient(rgba(11,23,19,.9),rgba(11,23,19,.96)),url('https://i.ytimg.com/vi/vUIyAf1wmBs/hqdefault.jpg') center/cover;color:#ece5d8;padding:38px 24px;text-align:center;border-top:1px solid rgba(200,168,106,.5)}
+@media(max-width:640px){section{padding:30px 16px}}
 </style><!-- Background: blurred still from Dario Rodighiero's own YouTube hotel-piano video --></head><body>
 <div class="banner">PREVIEW — not yet live · hotelpianoplayer.ie</div>
 <nav><a class="logo" href="#">Dario Rodighiero</a><a href="#enquire">Check availability</a></nav>
